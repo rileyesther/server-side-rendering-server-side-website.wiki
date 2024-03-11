@@ -16,5 +16,8 @@ Er is ook nog een alternatieve route die ik heb getekent namelijk ,je zou ook va
  
 ![IMG-3063](https://github.com/rileyesther/server-side-rendering-server-side-website/assets/144009597/0ae17b08-e1ef-460c-ab01-8a5955496ac6)
 
+## Wireflow
 
+
+![image](https://github.com/rileyesther/server-side-rendering-server-side-website/assets/144009597/905fcad6-6166-4e5d-8069-008f025ac9d9)
 
