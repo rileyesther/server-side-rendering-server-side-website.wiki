@@ -17,5 +17,11 @@ Er is ook nog een alternatieve route die ik heb getekent namelijk ,je zou ook va
 ![IMG-3063](https://github.com/rileyesther/server-side-rendering-server-side-website/assets/144009597/0ae17b08-e1ef-460c-ab01-8a5955496ac6)
 
 
+![image](https://github.com/rileyesther/server-side-rendering-server-side-website/assets/144009597/002dd6ec-3364-4d0a-b2f7-6fc40c26838d)
+
+
+
+![image](https://github.com/rileyesther/server-side-rendering-server-side-website/assets/144009597/d93e2682-c9db-46c3-a4e1-36e5037c5492)
+
 
 
