@@ -1,6 +1,4 @@
-# Projectanalyse
-
-***
+# Analyse
 
 
 In de initiële analysefase van het project stond mijn focus op het grondig begrijpen van de eisen en doelen van de opdrachtgever. Dit omvatte een diepgaande evaluatie van zowel de briefing als de debriefing, waarbij de essentie van de opdracht duidelijk werd gedefinieerd. Bovendien heb ik nauwgezet de huisstijl van Funda onderzocht om ervoor te zorgen dat het voorgestelde ontwerp naadloos aansluit bij de merkidentiteit.
