@@ -193,7 +193,7 @@ app.get('/', function (req, res) {
 Rendering van de indexpagina met dynamische data
 Wanneer een gebruiker de hoofdpagina van de webapplicatie bezoekt (de root URL /), wordt de indexpagina gerenderd. Hierbij wordt gebruik gemaakt van de EJS-template engine. De server haalt dynamische data op van de externe API en geeft deze door aan de indexpagina om te worden weergegeven.
 
-javascript
+```javascript
 Copy code
 app.set('view engine', 'ejs');
 app.set('views', './views');
@@ -203,17 +203,19 @@ app.get('/', function (req, res) {
         res.render('index', { houses: apiData.data });
     });
 });
+```
 De fetchJson functie retourneert een Promise, dus het gebruik van .then() maakt het mogelijk om te wachten tot de data is opgehaald voordat de indexpagina wordt gerenderd.
 
 Client-side Interactie met JavaScript
 Naast het opzetten van de server, wordt er ook JavaScript gebruikt voor het afhandelen van interacties aan de client-zijde. Deze interacties kunnen bijvoorbeeld zoekopdrachten zijn die de gebruiker invoert.
 
-javascript
+```javascript
 Copy code
 document.querySelector('.search-button').addEventListener('click', function () {
     // Code voor het verwerken van zoekopdrachten
     // ...
 });
+```
 Dit stukje code laat zien hoe een eventlistener wordt toegevoegd aan een zoekknop, zodat er acties kunnen worden uitgevoerd wanneer de gebruiker op de knop klikt. Hierdoor wordt een naadloze ervaring gecreëerd voor de gebruiker, waarbij ze kunnen interacteren met de webapplicatie zonder de pagina te hoeven herladen.
 
 
