@@ -99,3 +99,87 @@ const fetchJson = require('./helpers/fetch-json.js');
 ```
 
 Zo, dat is alles! Het opzetten van een server in Node.js met Express en EJS is nu een fluitje van een cent. Als je vragen hebt, stel ze gerust! 🚀
+
+## Bewaarde Huizen Webapplicatie
+
+Hey daar! Ik wil je graag vertellen over de Bewaarde Huizen webapplicatie die ik heb gebouwd. Laten we eens kijken naar wat ik heb gemaakt en hoe het werkt.
+
+### Functionaliteiten
+
+- Gebruikers kunnen door hun opgeslagen huizen bladeren.
+- Gebruikers kunnen zoeken naar huizen op basis van verschillende criteria zoals plaats, buurt, adres, enz.
+- Elke weergegeven woning bevat belangrijke informatie zoals adres, prijs, oppervlakte en aantal kamers.
+
+### Hoe het werkt
+
+De webapplicatie maakt gebruik van HTML, CSS en JavaScript voor de frontend en een Node.js backend. Hier volgt een korte uitleg van de belangrijkste onderdelen van de code:
+
+### HTML Structuur
+
+De HTML-structuur bevat de pagina-indeling en de elementen die worden gebruikt om huizen weer te geven. Bijvoorbeeld:
+
+- De navigatiebalk bevat links naar verschillende secties van de applicatie.
+- Het zoekgedeelte bevat invoervelden voor plaats, minimumprijs, maximumprijs en een zoekknop.
+
+### Dynamische HTML-generatie met EJS
+
+De applicatie maakt gebruik van EJS (Embedded JavaScript) om dynamisch HTML te genereren op basis van gegevens van de server. Bijvoorbeeld:
+
+```html
+<div class="house-grid">
+    <% houses.forEach(function(house) { %>
+        <article>
+            <!-- Afbeelding van het huis -->
+            <img class="house-image" src="https://fdnd-agency.directus.app/assets/<%= house.poster_image %>" alt="<%= house.street %>">
+            <!-- Informatie over het huis -->
+            <div class="house-info">
+                <div class="house-heading">
+                    <h2><%= house.street %></h2>
+                    <h2><%= house.house_nr %></h2>
+                </div>
+                <div class="house-location">
+                    <p><%= house.postal_code %></p>
+                    <p><%= house.city %></p>
+                </div>
+                <p class="house-price">€<%= house.price %></p> 
+                <div class="house-additional-information">
+                    <!-- Meer informatie over het huis -->
+                    <div>
+                        <p><%= house.m2 %></p>
+                        <img id="m2" src="/assets/fundam2.png" alt="fundam2">
+                    </div>
+                    <div>
+                        <p><%= house.rooms %></p>
+                        <img id="bed" src="/assets/fundabed.png" alt="fundabed">
+                    </div>
+                </div>
+            </div>
+        </article>
+    <% }) %>
+</div>
+```
+
+Dit deel van de code genereert dynamisch HTML voor elk huisobject in de `houses` array.
+
+### Client-side Interactie met JavaScript
+
+De JavaScript-code, zoals te vinden in `/scripts/script.js`, handelt interacties af zoals het verwerken van zoekopdrachten en het bijwerken van de UI. Bijvoorbeeld:
+
+```javascript
+// JavaScript code voor het afhandelen van zoekopdrachten
+document.querySelector('.search-button').addEventListener('click', function() {
+    // Code voor het verwerken van zoekopdrachten
+    // ...
+});
+```
+
+## Voorbeeldgebruik
+
+1. Open de webapplicatie in een webbrowser.
+2. Navigeer naar de sectie "Bewaarde huizen".
+3. Blader door de weergegeven huizen of gebruik de zoekbalk om specifieke huizen te vinden op basis van criteria zoals plaats, buurt, adres, enz.
+4. Bekijk de details van een huis door erop te klikken.
+
+## Conclusie
+
+De Bewaarde Huizen webapplicatie biedt gebruikers een handige manier om hun favoriete huizen op te slaan en te bekijken. Met een intuïtieve interface en krachtige zoekmogelijkheden is het eenvoudig om de perfecte woning te vinden.
