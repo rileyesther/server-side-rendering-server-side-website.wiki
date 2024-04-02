@@ -102,7 +102,7 @@ Zo, dat is alles! Het opzetten van een server in Node.js met Express en EJS is n
 
 ## Bewaarde Huizen Webapplicatie
 
-Hey daar! Ik wil je graag vertellen over de Bewaarde Huizen webapplicatie die ik heb gebouwd. Laten we eens kijken naar wat ik heb gemaakt en hoe het werkt.
+Nu wil ik graag vertellen over de Bewaarde Huizen webapplicatie die ik heb gebouwd. Laten we eens kijken naar wat ik heb gemaakt en hoe het werkt.
 
 ### Functionaliteiten
 
