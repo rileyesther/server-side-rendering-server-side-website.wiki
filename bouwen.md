@@ -173,6 +173,50 @@ document.querySelector('.search-button').addEventListener('click', function() {
 });
 ```
 
+Het opzetten van de server
+In het server.js bestand wordt de basis gelegd voor het opzetten van de server en het afhandelen van inkomende verzoeken. Laten we eens kijken naar wat er precies gebeurt:
+
+Data ophalen van een externe API
+Een cruciaal onderdeel van de server is het ophalen van gegevens van een externe API. Dit wordt gedaan met behulp van de fetchJson functie die geïmporteerd wordt uit het fetch-json.js bestand. Deze functie haalt data op van de opgegeven API-URL en zet deze om naar een JSON-object. De URL van de API wordt opgeslagen in de constante variabele apiUrl.
+
+javascript
+Copy code
+import fetchJson from './helpers/fetch-json.js';
+
+const apiUrl = 'https://fdnd-agency.directus.app/items/f_houses';
+
+app.get('/', function (req, res) {
+    fetchJson(apiUrl).then((apiData) => {
+        res.render('index', { houses: apiData.data });
+    });
+});
+Rendering van de indexpagina met dynamische data
+Wanneer een gebruiker de hoofdpagina van de webapplicatie bezoekt (de root URL /), wordt de indexpagina gerenderd. Hierbij wordt gebruik gemaakt van de EJS-template engine. De server haalt dynamische data op van de externe API en geeft deze door aan de indexpagina om te worden weergegeven.
+
+javascript
+Copy code
+app.set('view engine', 'ejs');
+app.set('views', './views');
+
+app.get('/', function (req, res) {
+    fetchJson(apiUrl).then((apiData) => {
+        res.render('index', { houses: apiData.data });
+    });
+});
+De fetchJson functie retourneert een Promise, dus het gebruik van .then() maakt het mogelijk om te wachten tot de data is opgehaald voordat de indexpagina wordt gerenderd.
+
+Client-side Interactie met JavaScript
+Naast het opzetten van de server, wordt er ook JavaScript gebruikt voor het afhandelen van interacties aan de client-zijde. Deze interacties kunnen bijvoorbeeld zoekopdrachten zijn die de gebruiker invoert.
+
+javascript
+Copy code
+document.querySelector('.search-button').addEventListener('click', function () {
+    // Code voor het verwerken van zoekopdrachten
+    // ...
+});
+Dit stukje code laat zien hoe een eventlistener wordt toegevoegd aan een zoekknop, zodat er acties kunnen worden uitgevoerd wanneer de gebruiker op de knop klikt. Hierdoor wordt een naadloze ervaring gecreëerd voor de gebruiker, waarbij ze kunnen interacteren met de webapplicatie zonder de pagina te hoeven herladen.
+
+
 ## Voorbeeldgebruik
 
 1. Open de webapplicatie in een webbrowser.
