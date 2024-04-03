@@ -36,7 +36,7 @@ Het is positief opgemerkt dat ik me goed heb gehouden aan de Funda merkidentitei
 De volgende stap in mijn proces is om na te denken over hoe gebruikers daadwerkelijk huizen aan een lijst kunnen toevoegen. Nu heb ik alleen een begin gemaakt met een form om lijsten aan te maken.  Verder vonden ze de sectie die ik heb gemaakt voor het aanmaken van lijsten goed.
  
 5. ` Focus op favorietenpagina:`
-* In plaats van te focussen op de pagina met details, is het handiger om aandacht te besteden aan de favorieten pagina. Dit is waar het meeste verandering in kan komen en ruimte voor nieuwe ideeën.
+In plaats van te focussen op de pagina met details, is het handiger om aandacht te besteden aan de favorieten pagina. Dit is waar het meeste verandering in kan komen en ruimte voor nieuwe ideeën.
  
 6. ` Prioriteiten stellen:`
 Het is belangrijk om prioriteiten te stellen tijdens dit project. Zo zorg je voor een goed werkende functionaliteit in plaats van alles tegelijk te doen.
