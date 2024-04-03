@@ -41,6 +41,6 @@ In plaats van te focussen op de pagina met details, is het handiger om aandacht 
 6. ` Prioriteiten stellen:`
 Het is belangrijk om prioriteiten te stellen tijdens dit project. Zo zorg je voor een goed werkende functionaliteit in plaats van alles tegelijk te doen.
  
-*Reflectie:*
+## Reflectie:
 De feedback die ik heb omtvangen biedt waardevolle inzichten in hoe ik mijn applicatie kan verbeteren voor een betere gebruikerservaring. Door de bovenstaande feedback mee te nemen en te verwerken kan ik uiteindelijk een meer gebruiksvriendelijke en effectieve applicatie bouwen die ook voldoet aan de daadwerkelijke eisen van de behoeften van de gebruikers. afbeeldingen even groot krijgen:`
  
