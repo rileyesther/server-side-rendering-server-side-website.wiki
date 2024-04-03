@@ -24,7 +24,7 @@ Het primaire doel van het project was om de 'bewaarde huizen' pagina te versterk
  
 Het einde van de sprint is benaderd en ik tijdens de sprint review bij Funda feedback ontvangen. Dit heeft  me inzicht gegeven en geholpen om mijn applicatie te verbeteren. Hier is een samenvatting van de feedback die ik heb ontvangen:
  
-1.### Sprint review Funda: Feedback en reflectie
+### Sprint review Funda: Feedback en reflectie
  
 Het einde van de sprint is benaderd en ik tijdens de sprint review bij Funda feedback ontvangen. Dit heeft  me inzicht gegeven en geholpen om mijn applicatie te verbeteren. Hier is een samenvatting van de feedback die ik heb ontvangen:
  
