@@ -1,11 +1,7 @@
-# Analyse
-
-
-In de initiële analysefase van het project stond mijn focus op het grondig begrijpen van de eisen en doelen van de opdrachtgever. Dit omvatte een diepgaande evaluatie van zowel de briefing als de debriefing, waarbij de essentie van de opdracht duidelijk werd gedefinieerd. Bovendien heb ik nauwgezet de huisstijl van Funda onderzocht om ervoor te zorgen dat het voorgestelde ontwerp naadloos aansluit bij de merkidentiteit.
 
 ## Opdrachtomschrijving
 
-Mijn betrokkenheid bij het project concentreerde zich op het herontwerpen van de 'bewaarde huizen' pagina op de Funda-website. Het primaire doel was om deze functie te verbeteren en een meer collaboratieve ervaring te bieden aan gebruikers die op zoek zijn naar een geschikte woning.
+Mijn betrokkenheid bij het project concentreerde zich op het herontwerpen van de 'bewaarde huizen' pagina op de Funda-website. Het primaire doel was om deze functie te verbeteren en een meer collaboratieve ervaring te bieden aan gebruikers die op zoek zijn naar een geschikte woning. Hierbij is het idee voor gebruikers om beoordelingspunten toe te kunnen voegen aan huizen in hun gedeelde lijst, om hun meer controle te geven.
 
 ## User Stories
 
