@@ -24,22 +24,31 @@ Het primaire doel van het project was om de 'bewaarde huizen' pagina te versterk
  
 Het einde van de sprint is benaderd en ik tijdens de sprint review bij Funda feedback ontvangen. Dit heeft  me inzicht gegeven en geholpen om mijn applicatie te verbeteren. Hier is een samenvatting van de feedback die ik heb ontvangen:
  
-1.` afbeeldingen even groot krijgen:`
+1.### Sprint review Funda: Feedback en reflectie
  
-Niet alle afbeeldingen zijn even groot , misschien is het een idee om een class te maken voor de afbeeldingen zodat ze allemaal even groot zijn op je website desondanks hun werkelijke grootte
+Het einde van de sprint is benaderd en ik tijdens de sprint review bij Funda feedback ontvangen. Dit heeft  me inzicht gegeven en geholpen om mijn applicatie te verbeteren. Hier is een samenvatting van de feedback die ik heb ontvangen:
  
-2. Gebruik van huisstijl:
+1.` Beter indelen van ruimtegebruik:`
  
-Ik heb me goed aan de huisstijl gehouden en alles ziet er netjes uit.
+De ruimte op de pagina moet beter worden gebruikt. De banner is te groot, waardoor gebruikers moeten scrollen om actie te ondernemen. Dit kan worden verbeterd door de lay out te heroverwegen en prioriteit te geven aan acties.
  
-3. focus op de favoriete pagina:
-
-Tijdens mijn sprint review had ik het erover dat ik nu aan de detail pagina wilden werken , de mensen van Funda raadde me aan om de focus te blijven leggen bij de favoriete pagina.
+2. `Gebruik van huisstijl:`
  
-5.` toegevoegde waarde van de zoekfucntie:`
+Het is positief opgemerkt dat ik me goed heb gehouden aan de Funda merkidentiteit en dat ik de huisstijl goed heb toegepast.
  
-Zoek functie is een leuk idee maar ze zagen niet wat dat zou toevoegen op dit moment aan de favoriete pagina .
+3. `Functionaliteit toevoegen:`
+ 
+De volgende stap in mijn proces is om na te denken over hoe gebruikers daadwerkelijk huizen aan een lijst kunnen toevoegen. Nu heb ik alleen een begin gemaakt met een form om lijsten aan te maken.  Verder vonden ze de sectie die ik heb gemaakt voor het aanmaken van lijsten goed.
+ 
+5.` Focus op favorietenpagina:`
+ 
+In plaats van te focussen op de pagina met details, is het handiger om aandacht te besteden aan de favorieten pagina. Dit is waar het meeste verandering in kan komen en ruimte voor nieuwe ideeën.
+ 
+6.` Prioriteiten stellen:`
+ 
+Het is belangrijk om prioriteiten te stellen tijdens dit project. Zo zorg je voor een goed werkende functionaliteit in plaats van alles tegelijk te doen.
  
 *Reflectie:*
  
-De feedback die ik heb ontvangen biedt waardevolle inzichten in hoe ik mijn applicatie kan verbeteren voor een betere gebruikerservaring. Door de bovenstaande feedback mee te nemen en te verwerken kan ik uiteindelijk een meer gebruiksvriendelijke en effectieve applicatie bouwen die ook voldoet aan de daadwerkelijke eisen van de behoeften van de gebruikers.
+De feedback die ik heb omtvangen biedt waardevolle inzichten in hoe ik mijn applicatie kan verbeteren voor een betere gebruikerservaring. Door de bovenstaande feedback mee te nemen en te verwerken kan ik uiteindelijk een meer gebruiksvriendelijke en effectieve applicatie bouwen die ook voldoet aan de daadwerkelijke eisen van de behoeften van de gebruikers. afbeeldingen even groot krijgen:`
+ 
