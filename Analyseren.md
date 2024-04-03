@@ -7,6 +7,15 @@ Funda wil graag dat wij hun 'bewaarde huizen' pagina op de Funda-website gaan he
 
 Om beter te begrijpen wat gebruikers willen, hebben we verschillende situaties opgesteld waarin gebruikers zich kunnen bevinden. Hierin hebben we opgeschreven wat ze graag willen doen, zoals het bekijken van hun favoriete huizen, het vinden van gedetailleerde informatie over elk huis, het maken van persoonlijke beoordelingen, en de optie om samen te werken met anderen bij het kiezen van huizen.
 
+* Als Gebruiker wil ik al mijn opgeslagen huizen kunnen zien, zodat ik een algemene indruk kan krijgen van welke huizen mij interesseren.
+
+*Als Gebruiker wil ik aangepaste lijsten van huizen kunnen maken die ik vervolgens kan delen met andere gebruikers, zodat we samen en op een asynchrone manier huizen kunnen goedkeuren of afwijzen.
+
+* Als Gebruiker wil ik aangepaste beoordelingspunten kunnen maken, zodat ik meer controle heb over de kwaliteiten van het object die ik waardeer.
+
+* Als Gebruiker wil ik alle details van een opgeslagen huis kunnen zien, zodat ik kan overwegen of het nog steeds een huis is dat ik in mijn favoriete huizenlijst wil houden.
+
+
 ## Hoofddoel
 
 Het belangrijkste doel van het project was om de 'bewaarde huizen' pagina te verbeteren door extra functies toe te voegen. Dit zou gebruikers meer controle geven over hun lijsten met favoriete huizen en tegelijkertijd de algehele gebruikerservaring verbeteren.
