@@ -12,7 +12,6 @@ Om beter te begrijpen wat gebruikers willen, hebben we verschillende situaties o
 Het belangrijkste doel van het project was om de 'bewaarde huizen' pagina te verbeteren door extra functies toe te voegen. Dit zou gebruikers meer controle geven over hun lijsten met favoriete huizen en tegelijkertijd de algehele gebruikerservaring verbeteren.
 
 ## Debriefing resultaten
- 
 1. Saved houses pagina: De Gebruiker navigeert naar de bewaarde huizen pagina en ziet een overzicht van alle opgeslagen huizen. Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
 2. ` Detailpagina huizeninfo:` De gebruiker klikt op een specifiek huis om gedetaileerde informatie te bekijken. Deze pagina bevat uitgebreide details als, specificaties, kenmerken of opmerkingen van de gebruiker. hierbij kan de gebruiker beoordelingen en aangepaste punten toevoegen bewerken of verwijderen.
 3. Aangepaste beoordelingspunten: De gebruiker kan navieren naar een sectie voor aangepaste beoordelingspunten en notities toevoegen
