@@ -9,7 +9,7 @@ Om beter te begrijpen wat gebruikers willen, hebben we verschillende situaties o
 
 * Als Gebruiker wil ik al mijn opgeslagen huizen kunnen zien, zodat ik een algemene indruk kan krijgen van welke huizen mij interesseren.
 
-*Als Gebruiker wil ik aangepaste lijsten van huizen kunnen maken die ik vervolgens kan delen met andere gebruikers, zodat we samen en op een asynchrone manier huizen kunnen goedkeuren of afwijzen.
+* Als Gebruiker wil ik aangepaste lijsten van huizen kunnen maken die ik vervolgens kan delen met andere gebruikers, zodat we samen en op een asynchrone manier huizen kunnen goedkeuren of afwijzen.
 
 * Als Gebruiker wil ik aangepaste beoordelingspunten kunnen maken, zodat ik meer controle heb over de kwaliteiten van het object die ik waardeer.
 
