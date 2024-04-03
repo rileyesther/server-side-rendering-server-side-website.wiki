@@ -7,9 +7,13 @@ Mijn betrokkenheid bij het project concentreerde zich op het herontwerpen van de
 
 Om een dieper inzicht te verkrijgen in de behoeften van de gebruikers, hebben we verschillende user stories geïdentificeerd. Deze omvatten onder andere de wens van gebruikers om hun opgeslagen huizen te kunnen bekijken, gedetailleerde informatie over elk huis te raadplegen, aangepaste beoordelingspunten te kunnen maken en de mogelijkheid om samen te werken met andere gebruikers bij het selecteren van huizen.
 
-## Debriefing Resultaten
 
-De uitkomsten van de debriefing hebben een helder beeld geschetst van de verwachte nieuwe functionaliteiten. Dit omvatte niet alleen de weergave van opgeslagen huizen en gedetailleerde huisinformatie, maar ook het toevoegen van aangepaste beoordelingspunten en het creëren van samenwerkingsopties voor gebruikers.
+## Debriefing resultaten
+ 
+1. Saved houses pagina: De Gebruiker navigeert naar de bewaarde huizen pagina en ziet een overzicht van alle opgeslagen huizen. Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
+2. ` Detailpagina huizeninfo:` De gebruiker klikt op een specifiek huis om gedetaileerde informatie te bekijken. Deze pagina bevat uitgebreide details als, specificaties, kenmerken of opmerkingen van de gebruiker. hierbij kan de gebruiker beoordelingen en aangepaste punten toevoegen bewerken of verwijderen.
+3. Aangepaste beoordelingspunten: De gebruiker kan navieren naar een sectie voor aangepaste beoordelingspunten en notities toevoegen
+4. Samenwerkingsopties: De gebruiker kan een aangepaste lijst maken en voegt huizen vanuit de bewaarde huizen sectie toe. Deze lijst kan worden gedeeld met andere gebruikers (via link?). Gebruikers kunnen ook samenwerken door aangepaste beoordelingen toe te voegen en opmerkingen achter te laten bij elk huis in de gedeelde lijst.
 
 ## Hoofddoel
 
