@@ -19,12 +19,12 @@ Voor het verkrijgen van bruikbare feedback heb ik drie gebruikerstests uitgevoer
 ### Feedback van Gebruikerstests
 
 #### Nadira:
-Sammy begreep dat de pagina ging over de algemene bewaarde huizen en vond het hoofddoel van de pagina helder. Ze merkte op dat hoewel de dummy content voor het aanmaken van lijsten duidelijk was, dit nog niet functioneel was. Over het algemeen vond ze de functionaliteit en het ontwerp van de pagina helder.
+Nadira begreep dat de pagina ging over de algemene bewaarde huizen en vond het hoofddoel van de pagina helder. Ze merkte op dat hoewel de dummy content voor het aanmaken van lijsten duidelijk was, dit nog niet functioneel was. Over het algemeen vond ze de functionaliteit en het ontwerp van de pagina helder.
 
 #### Zainab:
 Zainab gaf aan dat de huisitems beter gelabeld konden worden en dat de huizeninformatie niet helemaal duidelijk was vanwege de weergave van willekeurige getallen zonder uitleg. Ze vond echter dat het ontwerp er goed uitzag, mooi vormgegeven en in lijn was met de huisstijl van Funda.
 
 #### Sascha:
-Koen begreep duidelijk dat het een overzicht van bewaarde huizen was en vond het ontwerp er goed uitzien, mooi vormgegeven en duidelijk voor wat het op dat moment was. Hij merkte echter op dat hoewel lijsten konden worden aangemaakt, dit nog niet functioneel was vanwege het ontbreken van klikbare elementen.
+Sascha begreep duidelijk dat het een overzicht van bewaarde huizen was en vond het ontwerp er goed uitzien, mooi vormgegeven en duidelijk voor wat het op dat moment was. Hij merkte echter op dat hoewel lijsten konden worden aangemaakt, dit nog niet functioneel was vanwege het ontbreken van klikbare elementen.
 
 De feedback van de gebruikerstests bood waardevolle inzichten die me hebben geholpen om de gebruikerservaring verder te verbeteren en de functionaliteit van de pagina te optimaliseren.
