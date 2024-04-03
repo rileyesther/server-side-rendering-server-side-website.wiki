@@ -19,7 +19,7 @@ Het belangrijkste doel van het project was om de 'bewaarde huizen' pagina te ver
 
 
 ## Sprint review Funda: Feedback en reflectie
-1. `Afbeelding allemaal dezelfde maat:` De afbeelding zijn op zichzelf niet allemaal dezelfde maat , misschien is het een idee om css te kijken wat je kan doen om ze toch allemaal even groot op je pagina te laten uitkomen.
+1. `Afbeelding allemaal dezelfde maat:` De afbeeldingen zijn op zichzelf niet allemaal dezelfde maat , misschien is het een idee om css te kijken wat je kan doen om ze toch allemaal even groot op je pagina te laten uitkomen.
 2. ` Huistijl:` Je houd je goed aan de huisstijl en alles ziet er netjes uit
 3. `toegevoegde waarden van de searchbar:` De searchbar is een leuk idee en staat ook mooi , maar op dit moment zien wij nog niet de waarde ervan in.
 4. `Ruimte gebruik:` Je hebt nog wel veel whitespace op je pagina , kijk of je daar wat mee kan doen.
