@@ -8,6 +8,10 @@ Mijn betrokkenheid bij het project concentreerde zich op het herontwerpen van de
 Om een dieper inzicht te verkrijgen in de behoeften van de gebruikers, hebben we verschillende user stories geïdentificeerd. Deze omvatten onder andere de wens van gebruikers om hun opgeslagen huizen te kunnen bekijken, gedetailleerde informatie over elk huis te raadplegen, aangepaste beoordelingspunten te kunnen maken en de mogelijkheid om samen te werken met andere gebruikers bij het selecteren van huizen.
 
 
+## Hoofddoel
+
+Het primaire doel van het project was om de 'bewaarde huizen' pagina te versterken door middel van toegevoegde functionaliteiten, waardoor gebruikers meer controle kregen over hun lijsten met favoriete huizen en de algehele gebruikerservaring werd verbeterd.
+
 ## Debriefing resultaten
  
 1. Saved houses pagina: De Gebruiker navigeert naar de bewaarde huizen pagina en ziet een overzicht van alle opgeslagen huizen. Elk huis moet weergegeven worden met belangrijke details zoals locatie prijs etc.
@@ -15,9 +19,6 @@ Om een dieper inzicht te verkrijgen in de behoeften van de gebruikers, hebben we
 3. Aangepaste beoordelingspunten: De gebruiker kan navieren naar een sectie voor aangepaste beoordelingspunten en notities toevoegen
 4. Samenwerkingsopties: De gebruiker kan een aangepaste lijst maken en voegt huizen vanuit de bewaarde huizen sectie toe. Deze lijst kan worden gedeeld met andere gebruikers (via link?). Gebruikers kunnen ook samenwerken door aangepaste beoordelingen toe te voegen en opmerkingen achter te laten bij elk huis in de gedeelde lijst.
 
-## Hoofddoel
-
-Het primaire doel van het project was om de 'bewaarde huizen' pagina te versterken door middel van toegevoegde functionaliteiten, waardoor gebruikers meer controle kregen over hun lijsten met favoriete huizen en de algehele gebruikerservaring werd verbeterd.
 
 ## Geplande aanpak: Terugkoppeling opdrachtgever
 
