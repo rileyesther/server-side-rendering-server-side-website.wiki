@@ -1,16 +1,15 @@
 
 ## Opdrachtomschrijving
 
-Mijn betrokkenheid bij het project concentreerde zich op het herontwerpen van de 'bewaarde huizen' pagina op de Funda-website. Het primaire doel was om deze functie te verbeteren en een meer collaboratieve ervaring te bieden aan gebruikers die op zoek zijn naar een geschikte woning. Hierbij is het idee voor gebruikers om beoordelingspunten toe te kunnen voegen aan huizen in hun gedeelde lijst, om hun meer controle te geven.
+Funda wil graag dat wij hun 'bewaarde huizen' pagina op de Funda-website gaan herontwerpen. Het primaire doel was om deze functie te verbeteren en een meer collaboratieve ervaring te bieden aan gebruikers die op zoek zijn naar woningen. Hierbij is het idee voor gebruikers om beoordelingspunten toe te kunnen voegen aan huizen in hun gedeelde lijst.
 
 ## User Stories
 
-Om een dieper inzicht te verkrijgen in de behoeften van de gebruikers, hebben we verschillende user stories geïdentificeerd. Deze omvatten onder andere de wens van gebruikers om hun opgeslagen huizen te kunnen bekijken, gedetailleerde informatie over elk huis te raadplegen, aangepaste beoordelingspunten te kunnen maken en de mogelijkheid om samen te werken met andere gebruikers bij het selecteren van huizen.
-
+Om beter te begrijpen wat gebruikers willen, hebben we verschillende situaties opgesteld waarin gebruikers zich kunnen bevinden. Hierin hebben we opgeschreven wat ze graag willen doen, zoals het bekijken van hun favoriete huizen, het vinden van gedetailleerde informatie over elk huis, het maken van persoonlijke beoordelingen, en de optie om samen te werken met anderen bij het kiezen van huizen.
 
 ## Hoofddoel
 
-Het primaire doel van het project was om de 'bewaarde huizen' pagina te versterken door middel van toegevoegde functionaliteiten, waardoor gebruikers meer controle kregen over hun lijsten met favoriete huizen en de algehele gebruikerservaring werd verbeterd.
+Het belangrijkste doel van het project was om de 'bewaarde huizen' pagina te verbeteren door extra functies toe te voegen. Dit zou gebruikers meer controle geven over hun lijsten met favoriete huizen en tegelijkertijd de algehele gebruikerservaring verbeteren.
 
 ## Debriefing resultaten
  
